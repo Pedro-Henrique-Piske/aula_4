@@ -1,0 +1,13 @@
+com\exemplo\biblioteca\controller\BibliotecaController.class
+com\exemplo\biblioteca\model\Autor.class
+com\exemplo\biblioteca\repository\AutorRepository.class
+com\exemplo\biblioteca\repository\BibliotecaRepository.class
+com\exemplo\biblioteca\controller\AutorController.class
+com\exemplo\biblioteca\service\LeitorService.class
+com\exemplo\biblioteca\model\Leitor.class
+com\exemplo\biblioteca\BibliotecaApplication.class
+com\exemplo\biblioteca\model\Livro.class
+com\exemplo\biblioteca\controller\LeitorController.class
+com\exemplo\biblioteca\repository\LeitorRepository.class
+com\exemplo\biblioteca\service\AutorService.class
+com\exemplo\biblioteca\service\BibliotecaService.class

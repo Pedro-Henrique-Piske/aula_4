@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Livros</title>
+    <style>
+        .active { font-weight: bold; color: green; text-decoration: underline; }
+    </style>
+</head>
+<body>
+<h1>Sistema de Biblioteca</h1>
+
+<p>Você tem <span th:text="${total}">0</span> livros
+    (<span th:text="${disponiveis}">0</span> disponíveis,
+    <span th:text="${indisponiveis}">0</span> indisponíveis)</p>
+
+<div>
+    <a th:href="@{/livros}"
+       th:classappend="${filtroAtivo == null || filtroAtivo == 'todas'} ? 'active'">Todas</a> |
+    <a th:href="@{/livros(filtro='disponiveis')}"
+       th:classappend="${filtroAtivo == 'disponiveis'} ? 'active'">Disponíveis</a> |
+    <a th:href="@{/livros(filtro='indisponiveis')}"
+       th:classappend="${filtroAtivo == 'indisponiveis'} ? 'active'">Indisponíveis</a>
+</div>
+
+<table border="1">
+    <thead>
+    <tr>
+        <th>Título</th>
+        <th>Autor</th>
+        <th>Status</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="livro : ${livros}">
+        <td th:text="${livro.titulo}"></td>
+        <td th:text="${livro.autor}"></td>
+        <td th:text="${livro.disponivel ? 'Disponível' : 'Indisponível'}"></td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>
